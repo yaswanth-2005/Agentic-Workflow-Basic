@@ -22,7 +22,7 @@ export const summarizeContent = inngest.createFunction(
     const llmResult = await step.ai.infer("llm-call", {
       model: step.ai.models.gemini({
         model: "gemini-2.5-flash",
-        apiKey: "AIzaSyApWmotXbSoC8KoYuawoiXQ5tP87SylfKY",
+        apiKey: process.env.GEMINI_API_KEY,
       }),
       body: {
         systemInstruction: {
